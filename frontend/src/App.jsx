@@ -21,7 +21,7 @@ function App() {
     <div className="chat-app">
       {/* Header */}
       <header className="chat-header">
-        <h2>💬 Rashi Chat</h2>
+        <h2>💬 Chatifyy</h2>
         <span className="status">Online</span>
       </header>
 
